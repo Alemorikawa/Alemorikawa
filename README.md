@@ -1,4 +1,4 @@
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=8B949E&height=120&section=header"/> 
+<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=0D1117&height=120&section=header"/> 
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?color=8957E5&size=35&center=true&vCenter=true&width=1000&lines=HELLO,+My+name+is+Alessandra+Morikawa;I'm+42+years+old;I'm+from+Brazil;Data+Scientist;Be+Welcome!+:%29)](https://github.com/DenverCoder1/readme-typing-svg)
 
